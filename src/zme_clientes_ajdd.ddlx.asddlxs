@@ -1,0 +1,43 @@
+@Metadata.layer: #CORE
+
+@UI.headerInfo: {
+    typeName: 'Cliente',
+    title: {
+        type: #STANDARD,
+        value: 'NombreCompleto'
+    },
+    description: {
+        type: #STANDARD,
+        label: 'IdCliente'
+    },
+    imageUrl: 'Imagen'
+}
+annotate entity ZC_CLIENTES_AJDD with
+{
+  @UI.facet: [{
+    id: 'DetallesCliente',
+    label: 'Cliente',
+    type: #COLLECTION,
+    position : 10
+   },
+  {
+    id: 'Cliente',
+    parentId: 'DetallesCliente',
+    label: 'Detalles',
+    type: #FIELDGROUP_REFERENCE,
+    targetQualifier: 'DetallesCliente',
+    position : 10
+  }]
+
+  @UI.lineItem: [{ position: 20,
+                   importance: #HIGH }]
+  @UI.fieldGroup: [{ qualifier: 'DetallesCliente',
+                     position: 10 }]
+  IdCliente;
+  @UI.fieldGroup: [{ qualifier: 'DetallesCliente',
+                     position: 20 }]  
+  Acceso;
+  @UI.fieldGroup: [{ qualifier: 'DetallesCliente',
+                     position: 30 }]  
+  Email;
+}

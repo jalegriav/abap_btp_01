@@ -1,0 +1,5 @@
+@EndUserText.label: 'SD Libros'
+define service Z_SD_LIBROS_AJDD {
+  expose ZC_LIBROS_AJDD;
+  expose ZC_CLIENTES_AJDD;
+}

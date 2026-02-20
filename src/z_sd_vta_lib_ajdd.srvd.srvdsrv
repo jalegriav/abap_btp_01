@@ -1,0 +1,5 @@
+@EndUserText.label: 'Vta'
+define service Z_SD_VTA_LIB_AJDD {
+  expose Z_I_VTA_LIB_AJDD;
+  expose Z_B_INFO_CLN_AJDD;
+}

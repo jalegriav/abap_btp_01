@@ -1,0 +1,13 @@
+@Metadata.layer: #CORE
+annotate entity Z_B_INFO_CLN_AJDD with
+{
+  @UI.lineItem: [{ position: 10, importance: #LOW }]
+  IdCliente;
+  @UI.lineItem: [{ position: 20, importance: #LOW }]
+  Nombres;
+  @UI.lineItem: [{ position: 30, importance: #LOW }]
+  Apellidos;
+  @UI.lineItem: [{ position: 40, importance: #LOW }]
+  Email;
+
+}
